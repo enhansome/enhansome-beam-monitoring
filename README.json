@@ -754,7 +754,7 @@
             "language": "Elixir",
             "license": "MIT",
             "last_commit": "2026-11-27T12:54:32Z",
-            "open_issues": 16,
+            "open_issues": 18,
             "owner": "getsentry",
             "repo": "sentry-elixir",
             "stars": 693,
@@ -840,7 +840,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T18:50:07.921Z",
+    "last_updated": "2026-11-29T19:08:34.096Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of awesome BEAM monitoring libraries and resources",

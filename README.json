@@ -19,7 +19,7 @@
             "open_issues": 6,
             "owner": "beam-telemetry",
             "repo": "telemetry",
-            "stars": 923,
+            "stars": 924,
             "topics": [
               "elixir",
               "events",
@@ -45,7 +45,7 @@
             "open_issues": 11,
             "owner": "pinterest",
             "repo": "elixometer",
-            "stars": 824,
+            "stars": 823,
             "topics": [
               "elixir",
               "exometer",
@@ -67,10 +67,10 @@
             "language": "Erlang",
             "license": "Apache-2.0",
             "last_commit": "2018-11-07T02:47:54Z",
-            "open_issues": 14,
+            "open_issues": 15,
             "owner": "boundary",
             "repo": "folsom",
-            "stars": 583,
+            "stars": 581,
             "topics": []
           },
           "first_seen": "2026-08-28T21:21:10.455Z"
@@ -88,7 +88,7 @@
             "language": "Erlang",
             "license": "MIT",
             "last_commit": "2026-07-27T13:39:29Z",
-            "open_issues": 13,
+            "open_issues": 14,
             "owner": "prometheus-erl",
             "repo": "prometheus.erl",
             "stars": 355,
@@ -118,7 +118,7 @@
             "open_issues": 17,
             "owner": "lexmag",
             "repo": "statix",
-            "stars": 286,
+            "stars": 284,
             "topics": [
               "elixir",
               "instrumentation",
@@ -211,7 +211,7 @@
             "language": "Elixir",
             "license": "ISC",
             "last_commit": "2025-05-21T11:48:32Z",
-            "open_issues": 7,
+            "open_issues": 8,
             "owner": "lexmag",
             "repo": "fluxter",
             "stars": 106,
@@ -272,7 +272,7 @@
                 "open_issues": 8,
                 "owner": "spandex-project",
                 "repo": "spandex_phoenix",
-                "stars": 85,
+                "stars": 84,
                 "topics": [
                   "hacktoberfest"
                 ]
@@ -295,7 +295,7 @@
                 "open_issues": 5,
                 "owner": "spandex-project",
                 "repo": "spandex_ecto",
-                "stars": 32,
+                "stars": 31,
                 "topics": [
                   "hacktoberfest"
                 ]
@@ -314,7 +314,7 @@
             "open_issues": 19,
             "owner": "spandex-project",
             "repo": "spandex",
-            "stars": 346,
+            "stars": 344,
             "topics": [
               "hacktoberfest"
             ]
@@ -333,11 +333,11 @@
             "id": 63960295,
             "language": "Elixir",
             "license": "MIT",
-            "last_commit": "2026-12-01T14:07:07Z",
-            "open_issues": 35,
+            "last_commit": "2026-12-28T12:58:21Z",
+            "open_issues": 42,
             "owner": "appsignal",
             "repo": "appsignal-elixir",
-            "stars": 292,
+            "stars": 293,
             "topics": [
               "apm",
               "appsignal",
@@ -366,7 +366,7 @@
             "language": "Elixir",
             "license": "Apache-2.0",
             "last_commit": "2026-11-04T00:58:46Z",
-            "open_issues": 9,
+            "open_issues": 12,
             "owner": "newrelic",
             "repo": "elixir_agent",
             "stars": 267,
@@ -677,7 +677,7 @@
             "open_issues": 37,
             "owner": "census-instrumentation",
             "repo": "opencensus-erlang",
-            "stars": 135,
+            "stars": 134,
             "topics": [
               "cloud",
               "erlang",
@@ -753,11 +753,11 @@
             "id": 22933562,
             "language": "Elixir",
             "license": "MIT",
-            "last_commit": "2026-12-01T10:23:42Z",
-            "open_issues": 13,
+            "last_commit": "2026-12-30T16:28:24Z",
+            "open_issues": 12,
             "owner": "getsentry",
             "repo": "sentry-elixir",
-            "stars": 693,
+            "stars": 694,
             "topics": [
               "hacktoberfest",
               "sdk",
@@ -840,7 +840,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T08:46:50.051Z",
+    "last_updated": "2027-01-01T18:49:53.845Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of awesome BEAM monitoring libraries and resources",

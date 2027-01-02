@@ -118,7 +118,7 @@
             "open_issues": 17,
             "owner": "lexmag",
             "repo": "statix",
-            "stars": 284,
+            "stars": 283,
             "topics": [
               "elixir",
               "instrumentation",
@@ -783,7 +783,7 @@
             "open_issues": 8,
             "owner": "ForzaElixir",
             "repo": "rollbax",
-            "stars": 240,
+            "stars": 239,
             "topics": [
               "elixir",
               "rollbar"
@@ -840,7 +840,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2027-01-01T18:49:53.845Z",
+    "last_updated": "2027-01-02T17:22:03.491Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of awesome BEAM monitoring libraries and resources",
